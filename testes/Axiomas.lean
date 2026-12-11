@@ -124,3 +124,7 @@ import Eleicoes2026
 #print axioms Eleicoes2026.Totalizacao.Senadores.SP
 #print axioms Eleicoes2026.Totalizacao.Governadores.TO
 #print axioms Eleicoes2026.Totalizacao.Senadores.TO
+#print axioms Eleicoes2026.getD_acumular
+#print axioms Eleicoes2026.getD_foldl_acumular
+#print axioms Eleicoes2026.somar_correto
+#print axioms Eleicoes2026.somaDe_append

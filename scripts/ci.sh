@@ -83,3 +83,17 @@ fi
 
 echo ""
 echo "CI VERDE: C11 + ASan/UBSan + SHA-256 + dados regenerados + Lean 4 + testes + auditoria OK."
+
+if [ "${EL26_SECOES:-0}" = 1 ]; then
+  echo ""
+  echo "== [extra] Soma das secoes (EL26_SECOES=1) =="
+  SECOES="$TMPDIR/secoes-$$"
+  EL26_SAIDA="$SECOES" bash scripts/conferir-secoes.sh
+  if ! cmp -s fontes/conferencias/secoes.tsv "$SECOES/fontes/conferencias/secoes.tsv"; then
+    rm -rf "$SECOES"
+    echo "ERRO: fontes/conferencias/secoes.tsv diverge da conferencia refeita." >&2
+    exit 1
+  fi
+  rm -rf "$SECOES"
+  echo "CI VERDE tambem na soma das secoes."
+fi

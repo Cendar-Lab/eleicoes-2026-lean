@@ -14,3 +14,8 @@ name = "Eleicoes2026"
 name = "gerar"
 root = "Gerar"
 srcDir = "ferramentas/lean"
+
+[[lean_exe]]
+name = "somar"
+root = "Somar"
+srcDir = "ferramentas/lean"

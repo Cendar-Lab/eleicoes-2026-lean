@@ -32,7 +32,7 @@ publicados pelo TSE, travados por SHA-256, e verificam o modelo declarado da reg
 | 4 | Governadores | feita: 27 de 27 UFs conferidas pelo kernel |
 | 5 | Senadores | feita: 27 de 27 UFs, 54 eleitos conferidos pelo kernel |
 | 6 | Totalização no kernel | feita: município e zona → total, 3 cargos, 55 teoremas |
-| 7 | Totalização das seções | a fazer |
+| 7 | Totalização das seções | feita: 28 de 28 arquivos sem divergência (programa verificado) |
 | 8 | Auditoria independente e relatório | a fazer |
 | 9 | Deputados (sistema proporcional) | depois |
 
@@ -43,7 +43,8 @@ está fixada em `lean-toolchain`. Sem dependências além do Lean core e da bibl
 
 ```bash
 bash scripts/baixar-fontes.sh   # baixa os arquivos do TSE listados em fontes/tse-arquivos.tsv
-bash scripts/ci.sh              # C11 + SHA-256 das fontes + Lean 4 + auditoria
+bash scripts/ci.sh              # C11 + SHA-256 das fontes + dados regenerados + Lean 4 + testes
+bash scripts/conferir-secoes.sh # soma das seções (cerca de 10 minutos)
 ```
 
 Regras do projeto: [AGENTS.md](AGENTS.md).
