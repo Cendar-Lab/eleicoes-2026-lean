@@ -3,7 +3,7 @@
 
 Modelo da regra aplicada em 2026 a presidente, governador e senador.
 
-* Presidente e governador (Constituição, arts. 77, §§ 2º e 3º, e 28): é eleito quem obtém a maioria absoluta dos
+* Presidente e governador (Constituição, arts. 77, §§ 2º e 3º, 28 e, para o Distrito Federal, 32, § 2º): é eleito quem obtém a maioria absoluta dos
   votos válidos, não computados os brancos e os nulos; se ninguém a alcança, os dois mais votados vão ao segundo
   turno, e vence quem obtém a maioria dos votos válidos.
 * Senador (Constituição, art. 46): princípio majoritário. Em 2026 cada unidade da Federação renovou duas vagas, e

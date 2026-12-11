@@ -100,4 +100,5 @@ Sem os arquivos do TSE, `EL26_PULAR_DADOS=1 bash scripts/ci.sh` compila e confer
 dados já versionados. Se o TSE tiver republicado algum arquivo, o download regrava o manifesto com o novo hash
 (`git diff` mostra) e a regeneração dos dados no CI acusa qualquer diferença.
 
-Regras do projeto: [AGENTS.md](AGENTS.md). Licença: [MIT](LICENSE).
+Regras do projeto: [AGENTS.md](AGENTS.md). Licença do código e das provas: [MIT](LICENSE). Os textos legais, os leiames
+e os dados em `fontes/` e `Eleicoes2026/Dados/` são documentos e dados públicos da Câmara dos Deputados e do TSE.

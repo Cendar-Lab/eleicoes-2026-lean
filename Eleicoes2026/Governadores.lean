@@ -31,7 +31,7 @@ import Eleicoes2026.Dados.Governador.TO
 # Governadores, 2026
 
 Para cada unidade da Federação, o kernel do Lean confere que a situação de totalização publicada pelo TSE é a que a
-regra dos arts. 28 e 77 da Constituição determina, dados os votos nominais válidos por candidato: eleição em
+regra dos arts. 28, 32, § 2º, e 77 da Constituição determina, dados os votos nominais válidos por candidato: eleição em
 primeiro turno por maioria absoluta ou, sem ela, segundo turno entre os dois mais votados e vitória de quem obtém a
 maioria dos votos válidos.
 

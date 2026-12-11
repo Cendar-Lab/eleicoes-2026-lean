@@ -25,8 +25,9 @@ Leia antes de qualquer alteração. O padrão geral de Git e máquinas do grupo 
 8. **Quem revisa não é quem formalizou.** Módulo só é dado como revisado depois de conferência por outro agente ou por
    revisor humano.
 9. **Errata visível.** Erro de modelagem ou de leitura dos dados vira errata datada em `docs/erratas.md`.
-10. **Repositório privado** até a auditoria da etapa 8; abrir é decisão do titular. Não registre aqui IP, hostname ou
-    credenciais.
+10. **Repositório público (decisão do titular em 11/12/2026), ainda sem auditoria independente.** Não registre aqui
+    IP, hostname, credenciais, e-mail pessoal nem caminhos internos além dos de `scripts/env-kvm4.sh`. Commits saem com
+    o autor `Cendar Lab` e e-mail `noreply` do GitHub. Divulgação externa (posts, artigos) depende do titular.
 
 ## Operação na KVM 4
 
