@@ -18,7 +18,7 @@ publicados pelo TSE, travados por SHA-256, e verificam o modelo declarado da reg
 
 | Nível | O que cobre | Como |
 |---|---|---|
-| Kernel do Lean | regra dos eleitos; somas município/zona → UF → Brasil | `decide`/`rfl`, sem `native_decide` |
+| Kernel do Lean | regra dos eleitos; somas município/zona → UF → Brasil | `decide` e `decide +kernel`, sem `native_decide` |
 | Programa verificado | soma seção → município/zona | função com teorema de correção, executada compilada |
 
 ## Etapas
@@ -31,7 +31,7 @@ publicados pelo TSE, travados por SHA-256, e verificam o modelo declarado da reg
 | 3 | Presidente | feita: 3 teoremas conferidos pelo kernel |
 | 4 | Governadores | feita: 27 de 27 UFs conferidas pelo kernel |
 | 5 | Senadores | feita: 27 de 27 UFs, 54 eleitos conferidos pelo kernel |
-| 6 | Totalização no kernel | a fazer |
+| 6 | Totalização no kernel | feita: município e zona → total, 3 cargos, 55 teoremas |
 | 7 | Totalização das seções | a fazer |
 | 8 | Auditoria independente e relatório | a fazer |
 | 9 | Deputados (sistema proporcional) | depois |

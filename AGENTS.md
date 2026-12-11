@@ -39,4 +39,6 @@ Leia antes de qualquer alteração. O padrão geral de Git e máquinas do grupo 
 ## Git
 
 - Uma etapa = uma branch `feat/etapa-N-<assunto>` = um PR. Commits `tipo(escopo): descrição`, em português.
+- Decisão do titular (11/12/2026): este repositório não é operado pelo robô `prs-em-dia`. Com `bash scripts/ci.sh`
+  verde na KVM 4, o PR é mesclado na `main` na hora.
 - Antes de encerrar: `bash scripts/ci.sh` verde na KVM 4, `git status` limpo e nenhum commit só local.

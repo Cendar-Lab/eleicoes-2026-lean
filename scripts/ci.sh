@@ -59,11 +59,12 @@ if [ -n "$FORA" ]; then
   exit 1
 fi
 nice -n 19 ionice -c 3 lake env lean testes/Rejeicoes.lean
+nice -n 19 ionice -c 3 lake env lean testes/RejeicoesTotalizacao.lean
 echo "Axiomas dentro do permitido; resultados errados rejeitados."
 
 echo "== [8/8] Auditoria de regras =="
 PROIBIDOS='(^|[^A-Za-z0-9_])(sorry|admit|axiom|native_decide|unsafe|partial)($|[^A-Za-z0-9_])'
-if grep -rnE "$PROIBIDOS" Eleicoes2026.lean Eleicoes2026 testes/Rejeicoes.lean 2>/dev/null; then
+if grep -rnE "$PROIBIDOS" Eleicoes2026.lean Eleicoes2026 testes/Rejeicoes.lean testes/RejeicoesTotalizacao.lean 2>/dev/null; then
   echo "ERRO: termo proibido na biblioteca (AGENTS.md, regra 2)." >&2
   exit 1
 fi

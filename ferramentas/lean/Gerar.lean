@@ -154,11 +154,95 @@ def modoLean (sufixo tabela cargo ue : String) : IO Unit := do
   saida.putStrLn ""
   saida.putStrLn s!"end Eleicoes2026.Dados.{sufixo}"
 
+structure ChaveZona where
+  cargo : Nat
+  turno : Nat
+  numero : Nat
+  municipio : Nat
+  zona : Nat
+  deriving BEq, Hashable
+
+def ChaveZona.menor (a b : ChaveZona) : Bool :=
+  if a.turno != b.turno then a.turno < b.turno
+  else if a.numero != b.numero then a.numero < b.numero
+  else if a.municipio != b.municipio then a.municipio < b.municipio
+  else a.zona < b.zona
+
+/-- Texto Lean de um turno: lista de `PorCandidato`, seis parcelas por linha. -/
+def textoTurno (turno : Nat) (itens : Array (ChaveZona × Nat)) : String := Id.run do
+  let mut s := s!"def turno{turno} : List PorCandidato := ["
+  let mut atual : Option Nat := none
+  let mut naLinha := 0
+  for (c, v) in itens do
+    if c.turno == turno then
+      if atual != some c.numero then
+        if atual.isSome then s := s ++ "]⟩,"
+        s := s ++ s!"\n  ⟨{c.numero}, [\n    "
+        atual := some c.numero
+        naLinha := 0
+      else
+        s := s ++ (if naLinha == 0 then ",\n    " else ", ")
+      s := s ++ s!"⟨{c.municipio}, {c.zona}, {v}⟩"
+      naLinha := (naLinha + 1) % 6
+  if atual.isSome then s := s ++ "]⟩\n"
+  return s ++ "]\n"
+
+/-- `gerar zonas <SG_UF> <CD_CARGO>:<Sufixo>:<arquivo.lean> ...`: numa passada pelo CSV, grava para cada cargo
+pedido o módulo com os votos nominais válidos por candidato, município e zona na UF. -/
+def modoZonas (uf : String) (pedidos : List String) : IO Unit := do
+  let mut alvos : Array (String × String × String) := #[]
+  for p in pedidos do
+    match p.splitOn ":" with
+    | [cargo, sufixo, arquivo] => alvos := alvos.push (cargo, sufixo, arquivo)
+    | _ => falhar s!"pedido inválido (esperado cargo:Sufixo:arquivo): {p}"
+  let entrada ← IO.getStdin
+  let cabecalho := dividir (← entrada.getLine)
+  let iUf ← indice cabecalho "SG_UF"
+  let iTurno ← indice cabecalho "NR_TURNO"
+  let iCargo ← indice cabecalho "CD_CARGO"
+  let iNumero ← indice cabecalho "NR_CANDIDATO"
+  let iMunicipio ← indice cabecalho "CD_MUNICIPIO"
+  let iZona ← indice cabecalho "NR_ZONA"
+  let iValidos ← indice cabecalho "QT_VOTOS_NOMINAIS_VALIDOS"
+  let colunas := cabecalho.size
+  let mut mapa : HashMap ChaveZona Nat := {}
+  let mut linha := 1
+  repeat
+    let texto ← entrada.getLine
+    if texto.isEmpty then break
+    linha := linha + 1
+    let campos := dividir texto
+    if campos.size != colunas then
+      falhar s!"linha {linha}: {campos.size} campos, esperados {colunas}"
+    if campos[iUf]! == uf && alvos.any (·.1 == campos[iCargo]!) then
+      let chave : ChaveZona :=
+        { cargo := ← numero campos iCargo linha, turno := ← numero campos iTurno linha,
+          numero := ← numero campos iNumero linha, municipio := ← numero campos iMunicipio linha,
+          zona := ← numero campos iZona linha }
+      let validos ← numero campos iValidos linha
+      mapa := mapa.insert chave (mapa.getD chave 0 + validos)
+  let todos := mapa.toArray
+  for (cargo, sufixo, arquivo) in alvos do
+    let itens := (todos.filter fun (c, _) => toString c.cargo == cargo).qsort fun a b => a.1.menor b.1
+    let texto :=
+      "import Eleicoes2026.Nucleo.Totalizacao\n\n/-!\n" ++
+      s!"GERADO por `lake exe gerar zonas {uf} {cargo}:{sufixo}:{arquivo}`. Não edite à mão.\n" ++
+      "Votos nominais válidos por candidato, município e zona (`votacao_candidato_munzona` do TSE).\n" ++
+      "Cada parcela: código do município, número da zona, votos.\n-/\n\n" ++
+      s!"namespace Eleicoes2026.Dados.{sufixo}\n\n" ++
+      "-- Listas longas: o limite padrão de profundidade do elaborador não basta.\n" ++
+      "set_option maxRecDepth 100000\n\n" ++
+      textoTurno 1 itens ++ "\n" ++ textoTurno 2 itens ++ "\n" ++
+      s!"end Eleicoes2026.Dados.{sufixo}\n"
+    IO.FS.writeFile arquivo texto
+
 def main (args : List String) : IO UInt32 := do
   match args with
+  | "zonas" :: uf :: pedidos => modoZonas uf pedidos; pure 0
   | ["tsv", cargos] => modoTsv (cargos.splitOn ","); pure 0
   | ["lean", sufixo, tabela, cargo, ue] => modoLean sufixo tabela cargo ue; pure 0
   | _ =>
     IO.eprintln "uso: gerar tsv <CD_CARGO[,CD_CARGO...]> < votacao_candidato_munzona.csv (UTF-8)"
     IO.eprintln "     gerar lean <Sufixo> <tabela.tsv> <CD_CARGO> <SG_UE>"
+    IO.eprintln "     gerar zonas <SG_UF> <CD_CARGO>:<Sufixo>:<arquivo.lean> ... < votacao_candidato_munzona.csv (UTF-8)"
     pure 2
