@@ -1,7 +1,7 @@
 import Eleicoes2026.Nucleo.Conferencia
 
 /-!
-GERADO por `lake exe gerar lean Presidente fontes/derivados/presidente.tsv BR`. Não edite à mão.
+GERADO por `lake exe gerar lean Presidente fontes/derivados/presidente.tsv 1 BR`. Não edite à mão.
 Cada linha: número do candidato, votos nominais válidos e situação declarada pelo TSE.
 -/
 
@@ -28,5 +28,8 @@ def turno2 : List Declarado := [
   ⟨13, 64256232, .eleito⟩,
   ⟨22, 59826041, .naoEleito⟩
 ]
+
+/-- Segundo turno, se houve. -/
+def segundoTurno : Option (List Declarado) := some turno2
 
 end Eleicoes2026.Dados.Presidente

@@ -58,6 +58,14 @@ def MesmosCandidatos (primeiro segundo : List Declarado) : Prop :=
   (∀ d, d ∈ primeiro → (d.situacao = .segundoTurno ↔ d.numero ∈ numeros segundo)) ∧
   ∀ n, n ∈ numeros segundo → n ∈ numeros primeiro
 
+/-- Resultado completo de uma eleição para presidente ou governador. Sem segundo turno, o eleito teve a maioria
+absoluta no primeiro. Com segundo turno, ninguém a teve no primeiro, os dois mais votados foram ao segundo, e o
+eleito teve a maioria dos votos válidos do segundo. -/
+def ConfereMajoritario (primeiro : List Declarado) : Option (List Declarado) → Prop
+  | none => ConfereEleitoPorMaioria primeiro
+  | some segundo =>
+    ConfereSegundoTurno primeiro ∧ MesmosCandidatos primeiro segundo ∧ ConfereEleitoPorMaioria segundo
+
 instance (l : List Declarado) : Decidable (ConfereEleitoPorMaioria l) := by
   unfold ConfereEleitoPorMaioria; exact inferInstance
 
@@ -69,5 +77,11 @@ instance (l : List Declarado) : Decidable (ConfereDoisEleitos l) := by
 
 instance (p s : List Declarado) : Decidable (MesmosCandidatos p s) := by
   unfold MesmosCandidatos; exact inferInstance
+
+instance (p : List Declarado) (s : Option (List Declarado)) : Decidable (ConfereMajoritario p s) :=
+  match s with
+  | none => inferInstanceAs (Decidable (ConfereEleitoPorMaioria p))
+  | some t =>
+    inferInstanceAs (Decidable (ConfereSegundoTurno p ∧ MesmosCandidatos p t ∧ ConfereEleitoPorMaioria t))
 
 end Eleicoes2026

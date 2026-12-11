@@ -29,8 +29,8 @@ publicados pelo TSE, travados por SHA-256, e verificam o modelo declarado da reg
 | 1 | Fontes do TSE e textos legais travados por SHA-256 | feita |
 | 2 | Núcleo majoritário (regra e teoremas gerais) | feita |
 | 3 | Presidente | feita: 3 teoremas conferidos pelo kernel |
-| 4 | Governadores | a fazer |
-| 5 | Senadores | a fazer |
+| 4 | Governadores | feita: 27 de 27 UFs conferidas pelo kernel |
+| 5 | Senadores | feita: 27 de 27 UFs, 54 eleitos conferidos pelo kernel |
 | 6 | Totalização no kernel | a fazer |
 | 7 | Totalização das seções | a fazer |
 | 8 | Auditoria independente e relatório | a fazer |

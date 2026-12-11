@@ -32,14 +32,14 @@ else
   REGEN="$TMPDIR/regen-$$"
   trap 'rm -rf "$REGEN"' EXIT
   EL26_SAIDA="$REGEN" bash scripts/gerar-dados.sh
-  for gerado in fontes/derivados/*.tsv Eleicoes2026/Dados/*.lean; do
+  for gerado in $(find fontes/derivados Eleicoes2026/Dados -type f | sort); do
     if ! cmp -s "$gerado" "$REGEN/$gerado"; then
       echo "ERRO: $gerado diverge do que os arquivos do TSE geram. Rode scripts/gerar-dados.sh." >&2
       exit 1
     fi
   done
-  NO_REPO=$(ls fontes/derivados/*.tsv Eleicoes2026/Dados/*.lean | wc -l)
-  NA_REGEN=$(cd "$REGEN" && ls fontes/derivados/*.tsv Eleicoes2026/Dados/*.lean | wc -l)
+  NO_REPO=$(find fontes/derivados Eleicoes2026/Dados -type f | wc -l)
+  NA_REGEN=$(cd "$REGEN" && find fontes/derivados Eleicoes2026/Dados -type f | wc -l)
   if [ "$NO_REPO" != "$NA_REGEN" ]; then
     echo "ERRO: $NO_REPO arquivos gerados no repositorio, $NA_REGEN na regeneracao." >&2
     exit 1

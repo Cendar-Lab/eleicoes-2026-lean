@@ -47,3 +47,14 @@ etapa 7 (soma das seções).
   etapas 3 a 5. Conferir na recaptura, antes da etapa 9.
 - Para presidente, `QT_VOTOS_NOMINAIS` e `QT_VOTOS_NOMINAIS_VALIDOS` coincidem em todos os candidatos, e os totais
   de anulados e anulados sub judice são zero nos dois turnos.
+
+## Hipótese nomeada: destinação dos votos
+
+Para governador e senador, há candidatos com votos nominais totalizados e **zero votos nominais válidos** (por
+exemplo, o senador de número 111 no Acre: 145.244 nominais, 0 válidos). São votos que o TSE não destinou como
+válidos; o motivo de cada caso não foi apurado aqui. As tabelas `fontes/derivados/majoritarios-<UF>.tsv` mostram
+as duas colunas lado a lado.
+
+O projeto **adota a destinação publicada pelo TSE**: a regra é aplicada a `QT_VOTOS_NOMINAIS_VALIDOS`. Os teoremas
+não avaliam se cada anulação foi juridicamente correta; mudança de destinação por decisão judicial posterior muda
+os arquivos do TSE e obriga a recapturar e regerar.

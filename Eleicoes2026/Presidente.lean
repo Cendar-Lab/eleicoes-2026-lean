@@ -24,4 +24,7 @@ theorem candidatos_do_segundo_turno : MesmosCandidatos turno1 turno2 := by decid
 /-- Segundo turno (25/10/2026): o candidato que o TSE declarou eleito é o que teve a maioria dos votos válidos. -/
 theorem segundo_turno : ConfereEleitoPorMaioria turno2 := by decide
 
+/-- Resultado completo da eleição presidencial de 2026: os três fatos acima, numa só proposição. -/
+theorem resultado : ConfereMajoritario turno1 segundoTurno := by decide
+
 end Eleicoes2026.Presidente
