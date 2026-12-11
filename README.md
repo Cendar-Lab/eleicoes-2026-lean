@@ -1,0 +1,49 @@
+# Eleições 2026 em Lean 4
+
+Pesquisa da **Cendar Lab**: formalizar em **Lean 4 puro** a apuração das Eleições Gerais de 2026 no Brasil, a partir
+dos dados abertos do TSE.
+
+## O que o projeto prova
+
+1. **Resultado:** os eleitos para presidente, governador (27 UFs) e senador (54 vagas) são os que a regra legal manda
+   eleger, dados os totais oficiais por candidato.
+2. **Totalização:** a soma dos votos por seção reproduz os totais oficiais (seção → município/zona → UF → Brasil).
+
+## O que o projeto não prova
+
+Que a urna registrou o voto do eleitor corretamente, nem a elegibilidade de candidato. As provas partem dos arquivos
+publicados pelo TSE, travados por SHA-256, e verificam o modelo declarado da regra legal.
+
+## Dois níveis de garantia
+
+| Nível | O que cobre | Como |
+|---|---|---|
+| Kernel do Lean | regra dos eleitos; somas município/zona → UF → Brasil | `decide`/`rfl`, sem `native_decide` |
+| Programa verificado | soma seção → município/zona | função com teorema de correção, executada compilada |
+
+## Etapas
+
+| # | Etapa | Situação |
+|---|---|---|
+| 0 | Fundação (repositório, CI, regras) | em andamento |
+| 1 | Fontes do TSE e textos legais travados por SHA-256 | em andamento |
+| 2 | Núcleo majoritário (regra e teoremas gerais) | a fazer |
+| 3 | Presidente | a fazer |
+| 4 | Governadores | a fazer |
+| 5 | Senadores | a fazer |
+| 6 | Totalização no kernel | a fazer |
+| 7 | Totalização das seções | a fazer |
+| 8 | Auditoria independente e relatório | a fazer |
+| 9 | Deputados (sistema proporcional) | depois |
+
+## Como rodar
+
+Requer Linux com `gcc`, `make`, `curl`, `ionice` e o [elan](https://github.com/leanprover/elan). A versão do Lean
+está fixada em `lean-toolchain`. Sem dependências além do Lean core e da biblioteca padrão do C.
+
+```bash
+bash scripts/baixar-fontes.sh   # baixa os arquivos do TSE listados em fontes/tse-arquivos.tsv
+bash scripts/ci.sh              # C11 + SHA-256 das fontes + Lean 4 + auditoria
+```
+
+Regras do projeto: [AGENTS.md](AGENTS.md).

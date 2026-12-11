@@ -1,0 +1,32 @@
+# Lean 4 / Lake
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.hash
+
+# Binários e objetos C
+ferramentas/bin/
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Dados brutos do TSE (ficam fora do Git; ver fontes/MANIFESTO-DADOS.sha256), temporários e execuções
+dados/
+tmp/
+runs/
+*.log
+*.tmp
+*.zip
+
+# Segredos e editor
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
