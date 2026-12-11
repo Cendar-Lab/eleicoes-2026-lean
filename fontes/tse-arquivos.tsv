@@ -1,0 +1,34 @@
+# Arquivos do Portal de Dados Abertos do TSE usados pelo projeto (https://dadosabertos.tse.jus.br/dataset/resultados-2026).
+# Um caminho por linha, relativo a https://cdn.tse.jus.br/estatistica/sead/odsele/
+consulta_cand/consulta_cand_2026.zip
+detalhe_votacao_munzona/detalhe_votacao_munzona_2026.zip
+votacao_candidato_munzona/votacao_candidato_munzona_2026.zip
+votacao_secao/votacao_secao_2026_BR.zip
+votacao_secao/votacao_secao_2026_ZZ.zip
+votacao_secao/votacao_secao_2026_AC.zip
+votacao_secao/votacao_secao_2026_AL.zip
+votacao_secao/votacao_secao_2026_AM.zip
+votacao_secao/votacao_secao_2026_AP.zip
+votacao_secao/votacao_secao_2026_BA.zip
+votacao_secao/votacao_secao_2026_CE.zip
+votacao_secao/votacao_secao_2026_DF.zip
+votacao_secao/votacao_secao_2026_ES.zip
+votacao_secao/votacao_secao_2026_GO.zip
+votacao_secao/votacao_secao_2026_MA.zip
+votacao_secao/votacao_secao_2026_MG.zip
+votacao_secao/votacao_secao_2026_MS.zip
+votacao_secao/votacao_secao_2026_MT.zip
+votacao_secao/votacao_secao_2026_PA.zip
+votacao_secao/votacao_secao_2026_PB.zip
+votacao_secao/votacao_secao_2026_PE.zip
+votacao_secao/votacao_secao_2026_PI.zip
+votacao_secao/votacao_secao_2026_PR.zip
+votacao_secao/votacao_secao_2026_RJ.zip
+votacao_secao/votacao_secao_2026_RN.zip
+votacao_secao/votacao_secao_2026_RO.zip
+votacao_secao/votacao_secao_2026_RR.zip
+votacao_secao/votacao_secao_2026_RS.zip
+votacao_secao/votacao_secao_2026_SC.zip
+votacao_secao/votacao_secao_2026_SE.zip
+votacao_secao/votacao_secao_2026_SP.zip
+votacao_secao/votacao_secao_2026_TO.zip

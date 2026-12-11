@@ -1,0 +1,11 @@
+name = "eleicoes2026"
+version = "0.1.0"
+defaultTargets = ["Eleicoes2026"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Eleicoes2026"

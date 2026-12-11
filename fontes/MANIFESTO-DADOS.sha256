@@ -1,0 +1,4 @@
+# Manifesto SHA-256 dos arquivos do TSE (ficam fora do Git, em $EL26_DADOS)
+# Formato: <64-hex-sha256>  <caminho-relativo-a-$EL26_DADOS>
+# Gerado por: bash scripts/baixar-fontes.sh
+# Verificado por: (cd "$EL26_DADOS" && el26_hash --verificar <este arquivo>)

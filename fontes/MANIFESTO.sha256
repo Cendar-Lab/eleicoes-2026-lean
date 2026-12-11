@@ -1,0 +1,3 @@
+# Manifesto SHA-256 das fontes versionadas neste repositorio (textos legais e documentacao do TSE)
+# Formato: <64-hex-sha256>  <caminho-relativo-a-raiz-do-repo>
+# Verificado por: ./ferramentas/bin/el26_hash --verificar fontes/MANIFESTO.sha256
