@@ -2,3 +2,68 @@
 # Formato: <64-hex-sha256>  <caminho-relativo-a-$EL26_DADOS>
 # Gerado por: bash scripts/baixar-fontes.sh
 # Verificado por: (cd "$EL26_DADOS" && el26_hash --verificar <este arquivo>)
+# Origem: https://cdn.tse.jus.br/estatistica/sead/odsele/<caminho sem o prefixo tse/>
+# captura_utc=2026-12-11T04:15:29Z last_modified=Thu, 10 Dec 2026 22:35:34 GMT bytes=3654508
+3dec5e15dfc8f3f9df1abfd7867b1efda62eea238c79c5ea7585a88ffb755cdb  tse/consulta_cand/consulta_cand_2026.zip
+# captura_utc=2026-12-11T04:15:29Z last_modified=Thu, 10 Dec 2026 22:47:02 GMT bytes=4188897
+c37733a5e74c529c684b869949619dc0daefc27354f42aa510c1ed1591a8d208  tse/detalhe_votacao_munzona/detalhe_votacao_munzona_2026.zip
+# captura_utc=2026-12-11T04:15:36Z last_modified=Thu, 10 Dec 2026 23:31:55 GMT bytes=458831951
+08ff83cbf0033ed6fd1f3e83a6fa023b36e1dcecc98b4e25ff3a2efe81591c1e  tse/votacao_candidato_munzona/votacao_candidato_munzona_2026.zip
+# captura_utc=2026-12-11T04:15:40Z last_modified=Mon, 26 Oct 2026 17:42:32 GMT bytes=241891087
+c928321f63f2d095706fca73d4607c048d2ada23bda6876455d6911aaf1bc9c1  tse/votacao_secao/votacao_secao_2026_BR.zip
+# captura_utc=2026-12-11T04:15:41Z last_modified=Mon, 26 Oct 2026 17:38:21 GMT bytes=181030
+47d3f1c9de70b6d3ce64e2f7b6cc315e7f15096f03b2177a606dd0473a44345f  tse/votacao_secao/votacao_secao_2026_ZZ.zip
+# captura_utc=2026-12-11T04:15:41Z last_modified=Mon, 26 Oct 2026 17:38:05 GMT bytes=7981955
+fa0bc4a0e8ae41261a4d17f301f0dfd737329d911f6b86fe610bfab33794033f  tse/votacao_secao/votacao_secao_2026_AC.zip
+# captura_utc=2026-12-11T04:15:42Z last_modified=Mon, 26 Oct 2026 17:38:11 GMT bytes=21217478
+08a858c646212163ac247aa649086c39eecfebc8d7f7729c2e4e73ce52616ad9  tse/votacao_secao/votacao_secao_2026_AL.zip
+# captura_utc=2026-12-11T04:15:42Z last_modified=Mon, 26 Oct 2026 17:38:16 GMT bytes=37671588
+9c80cb7731e69496679ff3e831033944594551c2530a1dcd5ea51120ab035460  tse/votacao_secao/votacao_secao_2026_AM.zip
+# captura_utc=2026-12-11T04:15:42Z last_modified=Mon, 26 Oct 2026 17:38:08 GMT bytes=5958741
+3b9996b97dccca0f37bdb042eef1c478eae071508e6c52c6913ac2991cf3dca3  tse/votacao_secao/votacao_secao_2026_AP.zip
+# captura_utc=2026-12-11T04:15:44Z last_modified=Mon, 26 Oct 2026 17:41:44 GMT bytes=171034784
+fe19bd5afaf13f75a8f8569d89df293934577d0989e962fd9f0ee08c70669339  tse/votacao_secao/votacao_secao_2026_BA.zip
+# captura_utc=2026-12-11T04:16:07Z last_modified=Mon, 26 Oct 2026 17:39:51 GMT bytes=103120316
+679a618d80fdf85035c020ced788412f3d5b67e20dd616a0d6d75aa5e8e027a4  tse/votacao_secao/votacao_secao_2026_CE.zip
+# captura_utc=2026-12-11T04:16:08Z last_modified=Mon, 26 Oct 2026 17:38:43 GMT bytes=35961696
+d1c189f728bb08ca5db88f1d9f209722880f4ab9dfd2778c7d3dfe8be107d8b9  tse/votacao_secao/votacao_secao_2026_DF.zip
+# captura_utc=2026-12-11T04:16:08Z last_modified=Mon, 26 Oct 2026 17:38:34 GMT bytes=36106147
+10434c669b9ef7a20cde25545f8db78303b2a0306594df253e64f562bb6cc8b3  tse/votacao_secao/votacao_secao_2026_ES.zip
+# captura_utc=2026-12-11T04:16:09Z last_modified=Mon, 26 Oct 2026 17:39:44 GMT bytes=83816451
+b82316c58e57139e3db371b6d4669a93d5439eabbb8abebe9cbd02e8cbd295ee  tse/votacao_secao/votacao_secao_2026_GO.zip
+# captura_utc=2026-12-11T04:16:10Z last_modified=Mon, 26 Oct 2026 17:38:26 GMT bytes=68021627
+3e39391bb6c7a8ca1513d929335aab88a4166328d13aa3e772c545385301628b  tse/votacao_secao/votacao_secao_2026_MA.zip
+# captura_utc=2026-12-11T04:16:14Z last_modified=Mon, 26 Oct 2026 17:41:47 GMT bytes=267625809
+4d6cda601ab8127d0c7ef91558243e81d5f82ac23ce94f65891fe6cca5c1f868  tse/votacao_secao/votacao_secao_2026_MG.zip
+# captura_utc=2026-12-11T04:16:15Z last_modified=Mon, 26 Oct 2026 17:39:48 GMT bytes=22659531
+5a67c6e9d2ae5997c7ce535abea49c35feb97089cebf026136ac4d6e9d922c84  tse/votacao_secao/votacao_secao_2026_MS.zip
+# captura_utc=2026-12-11T04:16:15Z last_modified=Mon, 26 Oct 2026 17:38:48 GMT bytes=31060799
+3d91f38b185070a085e0e168de501a14f0b2bdbf072a5122e3456b2ea78a1acd  tse/votacao_secao/votacao_secao_2026_MT.zip
+# captura_utc=2026-12-11T04:16:16Z last_modified=Mon, 26 Oct 2026 17:41:29 GMT bytes=90146357
+76fc1734ad896851c130dfee728eb17afd00e2949b6e9ccc30ae076be4a7114a  tse/votacao_secao/votacao_secao_2026_PA.zip
+# captura_utc=2026-12-11T04:16:17Z last_modified=Mon, 26 Oct 2026 17:40:12 GMT bytes=37422947
+c2a3a9f3434d8267857b4d278ccc7f541e5bd8a2e8433f9d510215ada2bcbc75  tse/votacao_secao/votacao_secao_2026_PB.zip
+# captura_utc=2026-12-11T04:16:42Z last_modified=Mon, 26 Oct 2026 17:41:24 GMT bytes=105913869
+155edc0b66093549b6adce20bf321a73b8a73782c6eaa47ef22a50a639623e03  tse/votacao_secao/votacao_secao_2026_PE.zip
+# captura_utc=2026-12-11T04:16:42Z last_modified=Mon, 26 Oct 2026 17:40:51 GMT bytes=32293246
+5ed5696d80bea4cf828c1b3f708b6db642636f8fe30cb641ef355877a68885a9  tse/votacao_secao/votacao_secao_2026_PI.zip
+# captura_utc=2026-12-11T04:16:45Z last_modified=Mon, 26 Oct 2026 17:39:25 GMT bytes=152428338
+530d6d964ec460402b1dcaec8e0d128bdf9b53ded2e444ebe7c69900889e618e  tse/votacao_secao/votacao_secao_2026_PR.zip
+# captura_utc=2026-12-11T04:16:49Z last_modified=Mon, 26 Oct 2026 17:53:09 GMT bytes=296106129
+ec93c020ae1f0088216de92e5acc5d3211aefaf1fa589b961132bbf471ee3cf5  tse/votacao_secao/votacao_secao_2026_RJ.zip
+# captura_utc=2026-12-11T04:16:51Z last_modified=Mon, 26 Oct 2026 17:40:21 GMT bytes=26162748
+5d4866393b97b5e0b48e31dc0907a073718c00dfdfbf149d530d80f8c0e6789c  tse/votacao_secao/votacao_secao_2026_RN.zip
+# captura_utc=2026-12-11T04:16:51Z last_modified=Mon, 26 Oct 2026 17:39:55 GMT bytes=11526977
+6173a1e4141c7ef2e51788832ede50a4dec4b2d9ae0c0f8c4111bcfa5a036fed  tse/votacao_secao/votacao_secao_2026_RO.zip
+# captura_utc=2026-12-11T04:16:51Z last_modified=Mon, 26 Oct 2026 17:39:58 GMT bytes=5461444
+cc523589a5738f4549bc66f1119c6285d2b3f022c800f6071f6e92376aa266a6  tse/votacao_secao/votacao_secao_2026_RR.zip
+# captura_utc=2026-12-11T04:17:13Z last_modified=Mon, 26 Oct 2026 17:49:05 GMT bytes=149832038
+35f690742c8bb94c40e04762cf51ce0069be1363458e29b276df9aab4c599919  tse/votacao_secao/votacao_secao_2026_RS.zip
+# captura_utc=2026-12-11T04:17:14Z last_modified=Mon, 26 Oct 2026 17:40:48 GMT bytes=82014603
+ee3fcad42710bec1203154c4bf7e481cf9e9fdf0e5226f24f596727d5995cba9  tse/votacao_secao/votacao_secao_2026_SC.zip
+# captura_utc=2026-12-11T04:17:15Z last_modified=Mon, 26 Oct 2026 17:40:59 GMT bytes=19756325
+e4b77b8db4b173965bba72cbcd3ba1cbfd6173bab3146d5a573ab9685fed2829  tse/votacao_secao/votacao_secao_2026_SE.zip
+# captura_utc=2026-12-11T04:19:14Z last_modified=Mon, 26 Oct 2026 19:21:54 GMT bytes=808337068
+3c6693ce7bb338a865c9bc9d444504213a56d0d8518dbe39e310c397da57b977  tse/votacao_secao/votacao_secao_2026_SP.zip
+# captura_utc=2026-12-11T04:19:17Z last_modified=Mon, 26 Oct 2026 17:40:02 GMT bytes=13707414
+ace34f1c05e44efebb0ff77bf6232de585d3a4275e8ab7be65c79c84d69bed82  tse/votacao_secao/votacao_secao_2026_TO.zip

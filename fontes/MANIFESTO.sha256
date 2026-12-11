@@ -1,3 +1,12 @@
 # Manifesto SHA-256 das fontes versionadas neste repositorio (textos legais e documentacao do TSE)
 # Formato: <64-hex-sha256>  <caminho-relativo-a-raiz-do-repo>
 # Verificado por: ./ferramentas/bin/el26_hash --verificar fontes/MANIFESTO.sha256
+# Constituicao: Camara dos Deputados, texto atualizado ate a EC 142 (captura de 2026-12-09, mesma do constituicao-1988-lean)
+a7a0b393853d908e6f9dd32bf7fa7bb32dcf8918bb60c177f7d6a90c428dd3c3  fontes/camara-cf88-atualizada-2026-12-09-ec142.html
+# Lei 9.504/1997 (Lei das Eleicoes) e Lei 4.737/1965 (Codigo Eleitoral): Camara, legin/fed, texto atualizado. Captura UTC: 2026-12-11
+d655c3f20d9f446566a89bfa238e0642bc2b4db8fb876209ba114a9cbd0382da  fontes/camara-lei9504-1997-atualizada-2026-12-11.html
+b82825358ff11e41f89ea017ae00b93ade17e4fdf32c7a4fe9b01d2b63eb8fd7  fontes/camara-lei4737-1965-codigo-eleitoral-atualizado-2026-12-11.html
+# Leiame do TSE, extraido de cada zip registrado em MANIFESTO-DADOS.sha256
+ab8f184e1d99213321b8b1006828a5d835e24f3b582f23674e3380abd17e5215  fontes/tse-leiame-votacao-candidato-munzona-2026.pdf
+e408341e545bc198e90339261aa2771eec0d121abfb3f56de51a21db99ef43f2  fontes/tse-leiame-detalhe-votacao-munzona-2026.pdf
+fcd228746d87ef3509694de515e362aa12913afd1b2dc9ab2279bad31713f861  fontes/tse-leiame-votacao-secao-2026.pdf
