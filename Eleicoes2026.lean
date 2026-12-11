@@ -1,9 +1,15 @@
+import Eleicoes2026.Nucleo.Majoritario
+import Eleicoes2026.Nucleo.Conferencia
+import Eleicoes2026.Dados.Presidente
+import Eleicoes2026.Presidente
+
 /-!
 # Eleições Gerais de 2026 em Lean 4
 
-Módulo raiz da biblioteca. Os módulos entram por etapa:
+Módulo raiz da biblioteca.
 
-* `Eleicoes2026.Nucleo.Majoritario`: regra de eleição majoritária (etapa 2).
-* `Eleicoes2026.Presidente`, `Governadores`, `Senadores`: resultados conferidos (etapas 3 a 5).
-* `Eleicoes2026.Nucleo.Totalizacao` e `Conferencia`: soma por nível (etapas 6 e 7).
+* `Eleicoes2026.Nucleo.Majoritario`: regra de eleição majoritária e teoremas gerais.
+* `Eleicoes2026.Nucleo.Conferencia`: regra × situação declarada pelo TSE.
+* `Eleicoes2026.Dados`: módulos gerados a partir dos arquivos do TSE.
+* `Eleicoes2026.Presidente`: resultado da eleição presidencial conferido pelo kernel.
 -/

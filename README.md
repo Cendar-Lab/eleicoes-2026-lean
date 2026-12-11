@@ -25,10 +25,10 @@ publicados pelo TSE, travados por SHA-256, e verificam o modelo declarado da reg
 
 | # | Etapa | Situação |
 |---|---|---|
-| 0 | Fundação (repositório, CI, regras) | em andamento |
-| 1 | Fontes do TSE e textos legais travados por SHA-256 | em andamento |
-| 2 | Núcleo majoritário (regra e teoremas gerais) | a fazer |
-| 3 | Presidente | a fazer |
+| 0 | Fundação (repositório, CI, regras) | feita |
+| 1 | Fontes do TSE e textos legais travados por SHA-256 | feita |
+| 2 | Núcleo majoritário (regra e teoremas gerais) | feita |
+| 3 | Presidente | feita: 3 teoremas conferidos pelo kernel |
 | 4 | Governadores | a fazer |
 | 5 | Senadores | a fazer |
 | 6 | Totalização no kernel | a fazer |

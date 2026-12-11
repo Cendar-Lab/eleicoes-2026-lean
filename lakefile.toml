@@ -9,3 +9,8 @@ relaxedAutoImplicit = false
 
 [[lean_lib]]
 name = "Eleicoes2026"
+
+[[lean_exe]]
+name = "gerar"
+root = "Gerar"
+srcDir = "ferramentas/lean"
