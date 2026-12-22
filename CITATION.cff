@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se você utilizar este repositório ou suas provas em Lean 4, cite conforme abaixo."
+title: "Eleições Gerais do Brasil de 2026 em Lean 4"
+type: software
+authors:
+  - family-names: "da Silva Costa"
+    given-names: "Moisés"
+    orcid: "https://orcid.org/0009-0008-2002-5076"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-22"
+repository-code: "https://github.com/Cendar-Lab/eleicoes-2026-lean"
+abstract: >-
+  Apuração das eleições de 2026 para presidente, governador e senador formalizada em Lean 4 a partir
+  dos dados abertos do TSE, com arquivos travados por SHA-256. As provas mostram que o resultado declarado
+  decorre dos dados publicados segundo a regra legal; não provam que a urna registrou cada voto nem a
+  elegibilidade dos candidatos.
+keywords:
+  - "lean 4"
+  - "formal verification"
+  - "elections"
+  - "open data"
+  - "brazil"
